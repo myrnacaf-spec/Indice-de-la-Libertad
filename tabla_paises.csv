@@ -1,0 +1,793 @@
+"year","country","indice","rank","componente","variable_original","nombre_corto","indice_base","rank_base","dif_puntos","dif_rank"
+2023,"Colombia",69.06,3,"C1","Bi  Judicial independence","1_c1",69.19,3,-0.13,0
+2023,"El Salvador",59.99,5,"C1","Bi  Judicial independence","1_c1",59.91,5,0.08,0
+2023,"Mexico",64.81,4,"C1","Bi  Judicial independence","1_c1",64.92,4,-0.11,0
+2023,"Sweden",86.74,1,"C1","Bi  Judicial independence","1_c1",86.69,1,0.05,0
+2023,"United States of America",84.71,2,"C1","Bi  Judicial independence","1_c1",84.75,2,-0.04,0
+2023,"Venezuela",41.17,6,"C1","Bi  Judicial independence","1_c1",41.14,6,0.03,0
+2018,"Colombia",69.44,5,"C1","Bi  Judicial independence","1_c1",69.55,5,-0.11,0
+2018,"El Salvador",70.78,3,"C1","Bi  Judicial independence","1_c1",70.9,3,-0.12,0
+2018,"Mexico",69.64,4,"C1","Bi  Judicial independence","1_c1",69.77,4,-0.13,0
+2018,"Sweden",88,2,"C1","Bi  Judicial independence","1_c1",87.91,2,0.09,0
+2018,"United States of America",88.46,1,"C1","Bi  Judicial independence","1_c1",88.46,1,0,0
+2018,"Venezuela",39.33,6,"C1","Bi  Judicial independence","1_c1",39.32,6,0.01,0
+2013,"Colombia",69.01,4,"C1","Bi  Judicial independence","1_c1",69.17,4,-0.16,0
+2013,"El Salvador",72.32,3,"C1","Bi  Judicial independence","1_c1",72.47,3,-0.15,0
+2013,"Mexico",68.07,5,"C1","Bi  Judicial independence","1_c1",68.17,5,-0.1,0
+2013,"Sweden",88.87,1,"C1","Bi  Judicial independence","1_c1",88.78,1,0.09,0
+2013,"United States of America",88.68,2,"C1","Bi  Judicial independence","1_c1",88.69,2,-0.01,0
+2013,"Venezuela",45.67,6,"C1","Bi  Judicial independence","1_c1",45.6,6,0.07,0
+2023,"Colombia",69.31,3,"C1","Bviii Police and crime","2_c1",69.19,3,0.12,0
+2023,"El Salvador",60.29,5,"C1","Bviii Police and crime","2_c1",59.91,5,0.38,0
+2023,"Mexico",65.23,4,"C1","Bviii Police and crime","2_c1",64.92,4,0.31,0
+2023,"Sweden",86.78,1,"C1","Bviii Police and crime","2_c1",86.69,1,0.09,0
+2023,"United States of America",84.72,2,"C1","Bviii Police and crime","2_c1",84.75,2,-0.03,0
+2023,"Venezuela",41.38,6,"C1","Bviii Police and crime","2_c1",41.14,6,0.24,0
+2018,"Colombia",69.68,5,"C1","Bviii Police and crime","2_c1",69.55,5,0.13,0
+2018,"El Salvador",71.22,3,"C1","Bviii Police and crime","2_c1",70.9,3,0.32,0
+2018,"Mexico",70.11,4,"C1","Bviii Police and crime","2_c1",69.77,4,0.34,0
+2018,"Sweden",87.97,2,"C1","Bviii Police and crime","2_c1",87.91,2,0.06,0
+2018,"United States of America",88.46,1,"C1","Bviii Police and crime","2_c1",88.46,1,0,0
+2018,"Venezuela",39.47,6,"C1","Bviii Police and crime","2_c1",39.32,6,0.15,0
+2013,"Colombia",69.21,4,"C1","Bviii Police and crime","2_c1",69.17,4,0.04,0
+2013,"El Salvador",72.69,3,"C1","Bviii Police and crime","2_c1",72.47,3,0.22,0
+2013,"Mexico",68.55,5,"C1","Bviii Police and crime","2_c1",68.17,5,0.38,0
+2013,"Sweden",88.79,1,"C1","Bviii Police and crime","2_c1",88.78,1,0.01,0
+2013,"United States of America",88.69,2,"C1","Bviii Police and crime","2_c1",88.69,2,0,0
+2013,"Venezuela",45.84,6,"C1","Bviii Police and crime","2_c1",45.6,6,0.24,0
+2023,"Colombia",69.41,3,"C1","Bi Homicide","3_c1",69.19,3,0.22,0
+2023,"El Salvador",59.49,5,"C1","Bi Homicide","3_c1",59.91,5,-0.42,0
+2023,"Mexico",65.04,4,"C1","Bi Homicide","3_c1",64.92,4,0.12,0
+2023,"Sweden",86.56,1,"C1","Bi Homicide","3_c1",86.69,1,-0.13,0
+2023,"United States of America",84.63,2,"C1","Bi Homicide","3_c1",84.75,2,-0.12,0
+2023,"Venezuela",40.68,6,"C1","Bi Homicide","3_c1",41.14,6,-0.46,0
+2018,"Colombia",69.78,5,"C1","Bi Homicide","3_c1",69.55,5,0.23,0
+2018,"El Salvador",71.38,3,"C1","Bi Homicide","3_c1",70.9,3,0.48,0
+2018,"Mexico",70.07,4,"C1","Bi Homicide","3_c1",69.77,4,0.3,0
+2018,"Sweden",87.82,2,"C1","Bi Homicide","3_c1",87.91,2,-0.09,0
+2018,"United States of America",88.35,1,"C1","Bi Homicide","3_c1",88.46,1,-0.11,0
+2018,"Venezuela",39.56,6,"C1","Bi Homicide","3_c1",39.32,6,0.24,0
+2013,"Colombia",69.62,4,"C1","Bi Homicide","3_c1",69.17,4,0.45,0
+2013,"El Salvador",72.97,3,"C1","Bi Homicide","3_c1",72.47,3,0.5,0
+2013,"Mexico",68.17,5,"C1","Bi Homicide","3_c1",68.17,5,0,0
+2013,"Sweden",88.69,1,"C1","Bi Homicide","3_c1",88.78,1,-0.09,0
+2013,"United States of America",88.57,2,"C1","Bi Homicide","3_c1",88.69,2,-0.12,0
+2013,"Venezuela",45.91,6,"C1","Bi Homicide","3_c1",45.6,6,0.31,0
+2023,"Colombia",68.99,3,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",69.19,3,-0.2,0
+2023,"El Salvador",59.6,5,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",59.91,5,-0.31,0
+2023,"Mexico",64.54,4,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",64.92,4,-0.38,0
+2023,"Sweden",86.53,1,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",86.69,1,-0.16,0
+2023,"United States of America",84.5,2,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",84.75,2,-0.25,0
+2023,"Venezuela",40.73,6,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",41.14,6,-0.41,0
+2018,"Colombia",69.31,5,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",69.55,5,-0.24,0
+2018,"El Salvador",70.39,3,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",70.9,3,-0.51,0
+2018,"Mexico",69.33,4,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",69.77,4,-0.44,0
+2018,"Sweden",87.79,2,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",87.91,2,-0.12,0
+2018,"United States of America",88.27,1,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",88.46,1,-0.19,0
+2018,"Venezuela",38.75,6,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",39.32,6,-0.57,0
+2013,"Colombia",69.08,4,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",69.17,4,-0.09,0
+2013,"El Salvador",71.86,3,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",72.47,3,-0.61,0
+2013,"Mexico",67.83,5,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",68.17,5,-0.34,0
+2013,"Sweden",88.66,1,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",88.78,1,-0.12,0
+2013,"United States of America",88.45,2,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",88.69,2,-0.24,0
+2013,"Venezuela",44.91,6,"C1","Bii Disappearances, Conflicts, and Terrorism","4_c1",45.6,6,-0.69,0
+2023,"Colombia",69.1,3,"C1","Bv Legal integrity","5_c1",69.19,3,-0.09,0
+2023,"El Salvador",59.97,5,"C1","Bv Legal integrity","5_c1",59.91,5,0.06,0
+2023,"Mexico",64.95,4,"C1","Bv Legal integrity","5_c1",64.92,4,0.03,0
+2023,"Sweden",86.75,1,"C1","Bv Legal integrity","5_c1",86.69,1,0.06,0
+2023,"United States of America",84.75,2,"C1","Bv Legal integrity","5_c1",84.75,2,0,0
+2023,"Venezuela",41.25,6,"C1","Bv Legal integrity","5_c1",41.14,6,0.11,0
+2018,"Colombia",69.48,5,"C1","Bv Legal integrity","5_c1",69.55,5,-0.07,0
+2018,"El Salvador",70.97,3,"C1","Bv Legal integrity","5_c1",70.9,3,0.07,0
+2018,"Mexico",69.77,4,"C1","Bv Legal integrity","5_c1",69.77,4,0,0
+2018,"Sweden",87.89,2,"C1","Bv Legal integrity","5_c1",87.91,2,-0.02,0
+2018,"United States of America",88.37,1,"C1","Bv Legal integrity","5_c1",88.46,1,-0.09,0
+2018,"Venezuela",39.38,6,"C1","Bv Legal integrity","5_c1",39.32,6,0.06,0
+2013,"Colombia",69.06,4,"C1","Bv Legal integrity","5_c1",69.17,4,-0.11,0
+2013,"El Salvador",72.49,3,"C1","Bv Legal integrity","5_c1",72.47,3,0.02,0
+2013,"Mexico",68.2,5,"C1","Bv Legal integrity","5_c1",68.17,5,0.03,0
+2013,"Sweden",88.71,1,"C1","Bv Legal integrity","5_c1",88.78,1,-0.07,0
+2013,"United States of America",88.58,2,"C1","Bv Legal integrity","5_c1",88.69,2,-0.11,0
+2013,"Venezuela",45.67,6,"C1","Bv Legal integrity","5_c1",45.6,6,0.07,0
+2023,"Colombia",69.22,3,"C1","Biv Military interference","6_c1",69.19,3,0.03,0
+2023,"El Salvador",59.93,5,"C1","Biv Military interference","6_c1",59.91,5,0.02,0
+2023,"Mexico",64.87,4,"C1","Biv Military interference","6_c1",64.92,4,-0.05,0
+2023,"Sweden",86.73,1,"C1","Biv Military interference","6_c1",86.69,1,0.04,0
+2023,"United States of America",84.84,2,"C1","Biv Military interference","6_c1",84.75,2,0.09,0
+2023,"Venezuela",41.26,6,"C1","Biv Military interference","6_c1",41.14,6,0.12,0
+2018,"Colombia",69.58,5,"C1","Biv Military interference","6_c1",69.55,5,0.03,0
+2018,"El Salvador",70.85,3,"C1","Biv Military interference","6_c1",70.9,3,-0.05,0
+2018,"Mexico",69.64,4,"C1","Biv Military interference","6_c1",69.77,4,-0.13,0
+2018,"Sweden",87.88,2,"C1","Biv Military interference","6_c1",87.91,2,-0.03,0
+2018,"United States of America",88.58,1,"C1","Biv Military interference","6_c1",88.46,1,0.12,0
+2018,"Venezuela",39.46,6,"C1","Biv Military interference","6_c1",39.32,6,0.14,0
+2013,"Colombia",69.27,4,"C1","Biv Military interference","6_c1",69.17,4,0.1,0
+2013,"El Salvador",72.45,3,"C1","Biv Military interference","6_c1",72.47,3,-0.02,0
+2013,"Mexico",68.01,5,"C1","Biv Military interference","6_c1",68.17,5,-0.16,0
+2013,"Sweden",88.76,2,"C1","Biv Military interference","6_c1",88.78,1,-0.02,1
+2013,"United States of America",88.82,1,"C1","Biv Military interference","6_c1",88.69,2,0.13,-1
+2013,"Venezuela",45.81,6,"C1","Biv Military interference","6_c1",45.6,6,0.21,0
+2023,"Colombia",69.15,3,"C1","Factor 7 civil justice","7_c1",69.19,3,-0.04,0
+2023,"El Salvador",59.83,5,"C1","Factor 7 civil justice","7_c1",59.91,5,-0.08,0
+2023,"Mexico",64.93,4,"C1","Factor 7 civil justice","7_c1",64.92,4,0.01,0
+2023,"Sweden",86.75,1,"C1","Factor 7 civil justice","7_c1",86.69,1,0.06,0
+2023,"United States of America",84.89,2,"C1","Factor 7 civil justice","7_c1",84.75,2,0.14,0
+2023,"Venezuela",41.15,6,"C1","Factor 7 civil justice","7_c1",41.14,6,0.01,0
+2018,"Colombia",69.49,5,"C1","Factor 7 civil justice","7_c1",69.55,5,-0.06,0
+2018,"El Salvador",70.75,3,"C1","Factor 7 civil justice","7_c1",70.9,3,-0.15,0
+2018,"Mexico",69.76,4,"C1","Factor 7 civil justice","7_c1",69.77,4,-0.01,0
+2018,"Sweden",88.01,2,"C1","Factor 7 civil justice","7_c1",87.91,2,0.1,0
+2018,"United States of America",88.58,1,"C1","Factor 7 civil justice","7_c1",88.46,1,0.12,0
+2018,"Venezuela",39.16,6,"C1","Factor 7 civil justice","7_c1",39.32,6,-0.16,0
+2013,"Colombia",69.02,4,"C1","Factor 7 civil justice","7_c1",69.17,4,-0.15,0
+2013,"El Salvador",72.36,3,"C1","Factor 7 civil justice","7_c1",72.47,3,-0.11,0
+2013,"Mexico",68.24,5,"C1","Factor 7 civil justice","7_c1",68.17,5,0.07,0
+2013,"Sweden",88.93,1,"C1","Factor 7 civil justice","7_c1",88.78,1,0.15,0
+2013,"United States of America",88.84,2,"C1","Factor 7 civil justice","7_c1",88.69,2,0.15,0
+2013,"Venezuela",45.44,6,"C1","Factor 7 civil justice","7_c1",45.6,6,-0.16,0
+2023,"Colombia",69.33,3,"C1","Factor 8 criminal justice","8_c1",69.19,3,0.14,0
+2023,"El Salvador",60.14,5,"C1","Factor 8 criminal justice","8_c1",59.91,5,0.23,0
+2023,"Mexico",65.06,4,"C1","Factor 8 criminal justice","8_c1",64.92,4,0.14,0
+2023,"Sweden",86.79,1,"C1","Factor 8 criminal justice","8_c1",86.69,1,0.1,0
+2023,"United States of America",84.92,2,"C1","Factor 8 criminal justice","8_c1",84.75,2,0.17,0
+2023,"Venezuela",41.32,6,"C1","Factor 8 criminal justice","8_c1",41.14,6,0.18,0
+2018,"Colombia",69.68,5,"C1","Factor 8 criminal justice","8_c1",69.55,5,0.13,0
+2018,"El Salvador",71.01,3,"C1","Factor 8 criminal justice","8_c1",70.9,3,0.11,0
+2018,"Mexico",69.89,4,"C1","Factor 8 criminal justice","8_c1",69.77,4,0.12,0
+2018,"Sweden",88.03,2,"C1","Factor 8 criminal justice","8_c1",87.91,2,0.12,0
+2018,"United States of America",88.6,1,"C1","Factor 8 criminal justice","8_c1",88.46,1,0.14,0
+2018,"Venezuela",39.38,6,"C1","Factor 8 criminal justice","8_c1",39.32,6,0.06,0
+2013,"Colombia",69.15,4,"C1","Factor 8 criminal justice","8_c1",69.17,4,-0.02,0
+2013,"El Salvador",72.66,3,"C1","Factor 8 criminal justice","8_c1",72.47,3,0.19,0
+2013,"Mexico",68.3,5,"C1","Factor 8 criminal justice","8_c1",68.17,5,0.13,0
+2013,"Sweden",88.87,1,"C1","Factor 8 criminal justice","8_c1",88.78,1,0.09,0
+2013,"United States of America",88.83,2,"C1","Factor 8 criminal justice","8_c1",88.69,2,0.14,0
+2013,"Venezuela",45.62,6,"C1","Factor 8 criminal justice","8_c1",45.6,6,0.02,0
+2023,"Colombia",69.17,3,"C1","Prom_procjust","9_c1",69.19,3,-0.02,0
+2023,"El Salvador",59.98,5,"C1","Prom_procjust","9_c1",59.91,5,0.07,0
+2023,"Mexico",64.87,4,"C1","Prom_procjust","9_c1",64.92,4,-0.05,0
+2023,"Sweden",86.58,1,"C1","Prom_procjust","9_c1",86.69,1,-0.11,0
+2023,"United States of America",84.76,2,"C1","Prom_procjust","9_c1",84.75,2,0.01,0
+2023,"Venezuela",41.35,6,"C1","Prom_procjust","9_c1",41.14,6,0.21,0
+2018,"Colombia",69.49,5,"C1","Prom_procjust","9_c1",69.55,5,-0.06,0
+2018,"El Salvador",70.74,3,"C1","Prom_procjust","9_c1",70.9,3,-0.16,0
+2018,"Mexico",69.68,4,"C1","Prom_procjust","9_c1",69.77,4,-0.09,0
+2018,"Sweden",87.84,2,"C1","Prom_procjust","9_c1",87.91,2,-0.07,0
+2018,"United States of America",88.47,1,"C1","Prom_procjust","9_c1",88.46,1,0.01,0
+2018,"Venezuela",39.38,6,"C1","Prom_procjust","9_c1",39.32,6,0.06,0
+2013,"Colombia",69.11,4,"C1","Prom_procjust","9_c1",69.17,4,-0.06,0
+2013,"El Salvador",72.42,3,"C1","Prom_procjust","9_c1",72.47,3,-0.05,0
+2013,"Mexico",68.12,5,"C1","Prom_procjust","9_c1",68.17,5,-0.05,0
+2013,"Sweden",88.72,2,"C1","Prom_procjust","9_c1",88.78,1,-0.06,1
+2013,"United States of America",88.74,1,"C1","Prom_procjust","9_c1",88.69,2,0.05,-1
+2013,"Venezuela",45.54,6,"C1","Prom_procjust","9_c1",45.6,6,-0.06,0
+2023,"Colombia",68.33,3,"C2","Fi Direct Attacks on Press","1_c2",69.19,3,-0.86,0
+2023,"El Salvador",58.25,5,"C2","Fi Direct Attacks on Press","1_c2",59.91,5,-1.66,0
+2023,"Mexico",64.92,4,"C2","Fi Direct Attacks on Press","1_c2",64.92,4,0,0
+2023,"Sweden",86.69,1,"C2","Fi Direct Attacks on Press","1_c2",86.69,1,0,0
+2023,"United States of America",84.36,2,"C2","Fi Direct Attacks on Press","1_c2",84.75,2,-0.39,0
+2023,"Venezuela",39.2,6,"C2","Fi Direct Attacks on Press","1_c2",41.14,6,-1.94,0
+2018,"Colombia",69.02,5,"C2","Fi Direct Attacks on Press","1_c2",69.55,5,-0.53,0
+2018,"El Salvador",70.43,3,"C2","Fi Direct Attacks on Press","1_c2",70.9,3,-0.47,0
+2018,"Mexico",69.75,4,"C2","Fi Direct Attacks on Press","1_c2",69.77,4,-0.02,0
+2018,"Sweden",87.91,2,"C2","Fi Direct Attacks on Press","1_c2",87.91,2,0,0
+2018,"United States of America",88.57,1,"C2","Fi Direct Attacks on Press","1_c2",88.46,1,0.11,0
+2018,"Venezuela",37.94,6,"C2","Fi Direct Attacks on Press","1_c2",39.32,6,-1.38,0
+2013,"Colombia",69.01,4,"C2","Fi Direct Attacks on Press","1_c2",69.17,4,-0.16,0
+2013,"El Salvador",73.23,3,"C2","Fi Direct Attacks on Press","1_c2",72.47,3,0.76,0
+2013,"Mexico",68.42,5,"C2","Fi Direct Attacks on Press","1_c2",68.17,5,0.25,0
+2013,"Sweden",88.78,1,"C2","Fi Direct Attacks on Press","1_c2",88.78,1,0,0
+2013,"United States of America",88.7,2,"C2","Fi Direct Attacks on Press","1_c2",88.69,2,0.01,0
+2013,"Venezuela",44.01,6,"C2","Fi Direct Attacks on Press","1_c2",45.6,6,-1.59,0
+2023,"Colombia",70.25,3,"C2","D1","2_c2",69.19,3,1.06,0
+2023,"El Salvador",60.75,5,"C2","D1","2_c2",59.91,5,0.84,0
+2023,"Mexico",65.55,4,"C2","D1","2_c2",64.92,4,0.63,0
+2023,"Sweden",86.69,1,"C2","D1","2_c2",86.69,1,0,0
+2023,"United States of America",85.57,2,"C2","D1","2_c2",84.75,2,0.82,0
+2023,"Venezuela",42.74,6,"C2","D1","2_c2",41.14,6,1.6,0
+2018,"Colombia",70.44,4,"C2","D1","2_c2",69.55,5,0.89,-1
+2018,"El Salvador",71.76,3,"C2","D1","2_c2",70.9,3,0.86,0
+2018,"Mexico",70.4,5,"C2","D1","2_c2",69.77,4,0.63,1
+2018,"Sweden",87.91,2,"C2","D1","2_c2",87.91,2,0,0
+2018,"United States of America",88.41,1,"C2","D1","2_c2",88.46,1,-0.05,0
+2018,"Venezuela",40.64,6,"C2","D1","2_c2",39.32,6,1.32,0
+2013,"Colombia",69.88,4,"C2","D1","2_c2",69.17,4,0.71,0
+2013,"El Salvador",72.08,3,"C2","D1","2_c2",72.47,3,-0.39,0
+2013,"Mexico",68.66,5,"C2","D1","2_c2",68.17,5,0.49,0
+2013,"Sweden",88.78,1,"C2","D1","2_c2",88.78,1,0,0
+2013,"United States of America",88.68,2,"C2","D1","2_c2",88.69,2,-0.01,0
+2013,"Venezuela",47.02,6,"C2","D1","2_c2",45.6,6,1.42,0
+2023,"Colombia",69,3,"C2","freexp","3_c2",69.19,3,-0.19,0
+2023,"El Salvador",60.75,5,"C2","freexp","3_c2",59.91,5,0.84,0
+2023,"Mexico",64.3,4,"C2","freexp","3_c2",64.92,4,-0.62,0
+2023,"Sweden",86.69,1,"C2","freexp","3_c2",86.69,1,0,0
+2023,"United States of America",84.32,2,"C2","freexp","3_c2",84.75,2,-0.43,0
+2023,"Venezuela",41.49,6,"C2","freexp","3_c2",41.14,6,0.35,0
+2018,"Colombia",69.19,4,"C2","freexp","3_c2",69.55,5,-0.36,-1
+2018,"El Salvador",70.51,3,"C2","freexp","3_c2",70.9,3,-0.39,0
+2018,"Mexico",69.15,5,"C2","freexp","3_c2",69.77,4,-0.62,1
+2018,"Sweden",87.91,2,"C2","freexp","3_c2",87.91,2,0,0
+2018,"United States of America",88.41,1,"C2","freexp","3_c2",88.46,1,-0.05,0
+2018,"Venezuela",39.39,6,"C2","freexp","3_c2",39.32,6,0.07,0
+2013,"Colombia",68.63,4,"C2","freexp","3_c2",69.17,4,-0.54,0
+2013,"El Salvador",72.08,3,"C2","freexp","3_c2",72.47,3,-0.39,0
+2013,"Mexico",67.41,5,"C2","freexp","3_c2",68.17,5,-0.76,0
+2013,"Sweden",88.78,1,"C2","freexp","3_c2",88.78,1,0,0
+2013,"United States of America",88.68,2,"C2","freexp","3_c2",88.69,2,-0.01,0
+2013,"Venezuela",45.77,6,"C2","freexp","3_c2",45.6,6,0.17,0
+2023,"Colombia",69.41,3,"C3","v2cseeorgs_osp","1_c3",69.19,3,0.22,0
+2023,"El Salvador",60.16,5,"C3","v2cseeorgs_osp","1_c3",59.91,5,0.25,0
+2023,"Mexico",65.13,4,"C3","v2cseeorgs_osp","1_c3",64.92,4,0.21,0
+2023,"Sweden",86.93,1,"C3","v2cseeorgs_osp","1_c3",86.69,1,0.24,0
+2023,"United States of America",84.87,2,"C3","v2cseeorgs_osp","1_c3",84.75,2,0.12,0
+2023,"Venezuela",41.58,6,"C3","v2cseeorgs_osp","1_c3",41.14,6,0.44,0
+2018,"Colombia",69.72,5,"C3","v2cseeorgs_osp","1_c3",69.55,5,0.17,0
+2018,"El Salvador",70.97,3,"C3","v2cseeorgs_osp","1_c3",70.9,3,0.07,0
+2018,"Mexico",69.78,4,"C3","v2cseeorgs_osp","1_c3",69.77,4,0.01,0
+2018,"Sweden",88.02,2,"C3","v2cseeorgs_osp","1_c3",87.91,2,0.11,0
+2018,"United States of America",88.5,1,"C3","v2cseeorgs_osp","1_c3",88.46,1,0.04,0
+2018,"Venezuela",39.79,6,"C3","v2cseeorgs_osp","1_c3",39.32,6,0.47,0
+2013,"Colombia",69.15,4,"C3","v2cseeorgs_osp","1_c3",69.17,4,-0.02,0
+2013,"El Salvador",72.69,3,"C3","v2cseeorgs_osp","1_c3",72.47,3,0.22,0
+2013,"Mexico",68.37,5,"C3","v2cseeorgs_osp","1_c3",68.17,5,0.2,0
+2013,"Sweden",88.88,1,"C3","v2cseeorgs_osp","1_c3",88.78,1,0.1,0
+2013,"United States of America",88.75,2,"C3","v2cseeorgs_osp","1_c3",88.69,2,0.06,0
+2013,"Venezuela",46.08,6,"C3","v2cseeorgs_osp","1_c3",45.6,6,0.48,0
+2023,"Colombia",69.16,3,"C3","v2csreprss_osp","2_c3",69.19,3,-0.03,0
+2023,"El Salvador",60.36,5,"C3","v2csreprss_osp","2_c3",59.91,5,0.45,0
+2023,"Mexico",65.2,4,"C3","v2csreprss_osp","2_c3",64.92,4,0.28,0
+2023,"Sweden",86.64,1,"C3","v2csreprss_osp","2_c3",86.69,1,-0.05,0
+2023,"United States of America",84.88,2,"C3","v2csreprss_osp","2_c3",84.75,2,0.13,0
+2023,"Venezuela",41.54,6,"C3","v2csreprss_osp","2_c3",41.14,6,0.4,0
+2018,"Colombia",69.69,5,"C3","v2csreprss_osp","2_c3",69.55,5,0.14,0
+2018,"El Salvador",70.88,3,"C3","v2csreprss_osp","2_c3",70.9,3,-0.02,0
+2018,"Mexico",69.87,4,"C3","v2csreprss_osp","2_c3",69.77,4,0.1,0
+2018,"Sweden",87.9,2,"C3","v2csreprss_osp","2_c3",87.91,2,-0.01,0
+2018,"United States of America",88.43,1,"C3","v2csreprss_osp","2_c3",88.46,1,-0.03,0
+2018,"Venezuela",39.67,6,"C3","v2csreprss_osp","2_c3",39.32,6,0.35,0
+2013,"Colombia",69.03,4,"C3","v2csreprss_osp","2_c3",69.17,4,-0.14,0
+2013,"El Salvador",72.59,3,"C3","v2csreprss_osp","2_c3",72.47,3,0.12,0
+2013,"Mexico",68.24,5,"C3","v2csreprss_osp","2_c3",68.17,5,0.07,0
+2013,"Sweden",88.77,1,"C3","v2csreprss_osp","2_c3",88.78,1,-0.01,0
+2013,"United States of America",88.71,2,"C3","v2csreprss_osp","2_c3",88.69,2,0.02,0
+2013,"Venezuela",45.88,6,"C3","v2csreprss_osp","2_c3",45.6,6,0.28,0
+2023,"Colombia",69.04,3,"C3","freass","3_c3",69.19,3,-0.15,0
+2023,"El Salvador",60.34,5,"C3","freass","3_c3",59.91,5,0.43,0
+2023,"Mexico",64.61,4,"C3","freass","3_c3",64.92,4,-0.31,0
+2023,"Sweden",86.62,1,"C3","freass","3_c3",86.69,1,-0.07,0
+2023,"United States of America",84.66,2,"C3","freass","3_c3",84.75,2,-0.09,0
+2023,"Venezuela",41.19,6,"C3","freass","3_c3",41.14,6,0.05,0
+2018,"Colombia",69.36,5,"C3","freass","3_c3",69.55,5,-0.19,0
+2018,"El Salvador",71.22,3,"C3","freass","3_c3",70.9,3,0.32,0
+2018,"Mexico",69.53,4,"C3","freass","3_c3",69.77,4,-0.24,0
+2018,"Sweden",87.87,2,"C3","freass","3_c3",87.91,2,-0.04,0
+2018,"United States of America",88.41,1,"C3","freass","3_c3",88.46,1,-0.05,0
+2018,"Venezuela",39.41,6,"C3","freass","3_c3",39.32,6,0.09,0
+2013,"Colombia",69.48,4,"C3","freass","3_c3",69.17,4,0.31,0
+2013,"El Salvador",72.35,3,"C3","freass","3_c3",72.47,3,-0.12,0
+2013,"Mexico",67.89,5,"C3","freass","3_c3",68.17,5,-0.28,0
+2013,"Sweden",88.74,1,"C3","freass","3_c3",88.78,1,-0.04,0
+2013,"United States of America",88.65,2,"C3","freass","3_c3",88.69,2,-0.04,0
+2013,"Venezuela",45.82,6,"C3","freass","3_c3",45.6,6,0.22,0
+2023,"Colombia",69.1,3,"C3","freedom_pp","4_c3",69.19,3,-0.09,0
+2023,"El Salvador",59.55,5,"C3","freedom_pp","4_c3",59.91,5,-0.36,0
+2023,"Mexico",64.9,4,"C3","freedom_pp","4_c3",64.92,4,-0.02,0
+2023,"Sweden",86.67,1,"C3","freedom_pp","4_c3",86.69,1,-0.02,0
+2023,"United States of America",84.67,2,"C3","freedom_pp","4_c3",84.75,2,-0.08,0
+2023,"Venezuela",41.01,6,"C3","freedom_pp","4_c3",41.14,6,-0.13,0
+2018,"Colombia",69.42,5,"C3","freedom_pp","4_c3",69.55,5,-0.13,0
+2018,"El Salvador",70.76,3,"C3","freedom_pp","4_c3",70.9,3,-0.14,0
+2018,"Mexico",69.79,4,"C3","freedom_pp","4_c3",69.77,4,0.02,0
+2018,"Sweden",87.9,2,"C3","freedom_pp","4_c3",87.91,2,-0.01,0
+2018,"United States of America",88.42,1,"C3","freedom_pp","4_c3",88.46,1,-0.04,0
+2018,"Venezuela",39.12,6,"C3","freedom_pp","4_c3",39.32,6,-0.2,0
+2013,"Colombia",69.04,4,"C3","freedom_pp","4_c3",69.17,4,-0.13,0
+2013,"El Salvador",72.38,3,"C3","freedom_pp","4_c3",72.47,3,-0.09,0
+2013,"Mexico",68.14,5,"C3","freedom_pp","4_c3",68.17,5,-0.03,0
+2013,"Sweden",88.77,1,"C3","freedom_pp","4_c3",88.78,1,-0.01,0
+2013,"United States of America",88.67,2,"C3","freedom_pp","4_c3",88.69,2,-0.02,0
+2013,"Venezuela",45.18,6,"C3","freedom_pp","4_c3",45.6,6,-0.42,0
+2023,"Colombia",69.36,3,"C3","freerel_av","5_c3",69.19,3,0.17,0
+2023,"El Salvador",59.37,5,"C3","freerel_av","5_c3",59.91,5,-0.54,0
+2023,"Mexico",64.73,4,"C3","freerel_av","5_c3",64.92,4,-0.19,0
+2023,"Sweden",86.63,1,"C3","freerel_av","5_c3",86.69,1,-0.06,0
+2023,"United States of America",84.69,2,"C3","freerel_av","5_c3",84.75,2,-0.06,0
+2023,"Venezuela",40.7,6,"C3","freerel_av","5_c3",41.14,6,-0.44,0
+2018,"Colombia",69.65,5,"C3","freerel_av","5_c3",69.55,5,0.1,0
+2018,"El Salvador",70.75,3,"C3","freerel_av","5_c3",70.9,3,-0.15,0
+2018,"Mexico",69.9,4,"C3","freerel_av","5_c3",69.77,4,0.13,0
+2018,"Sweden",87.89,2,"C3","freerel_av","5_c3",87.91,2,-0.02,0
+2018,"United States of America",88.44,1,"C3","freerel_av","5_c3",88.46,1,-0.02,0
+2018,"Venezuela",38.89,6,"C3","freerel_av","5_c3",39.32,6,-0.43,0
+2013,"Colombia",69.26,4,"C3","freerel_av","5_c3",69.17,4,0.09,0
+2013,"El Salvador",72.38,3,"C3","freerel_av","5_c3",72.47,3,-0.09,0
+2013,"Mexico",68.26,5,"C3","freerel_av","5_c3",68.17,5,0.09,0
+2013,"Sweden",88.75,1,"C3","freerel_av","5_c3",88.78,1,-0.03,0
+2013,"United States of America",88.66,2,"C3","freerel_av","5_c3",88.69,2,-0.03,0
+2013,"Venezuela",45.27,6,"C3","freerel_av","5_c3",45.6,6,-0.33,0
+2023,"Colombia",69.08,3,"C3","v2csrlgrep_osp","6_c3",69.19,3,-0.11,0
+2023,"El Salvador",59.71,5,"C3","v2csrlgrep_osp","6_c3",59.91,5,-0.2,0
+2023,"Mexico",64.96,4,"C3","v2csrlgrep_osp","6_c3",64.92,4,0.04,0
+2023,"Sweden",86.64,1,"C3","v2csrlgrep_osp","6_c3",86.69,1,-0.05,0
+2023,"United States of America",84.71,2,"C3","v2csrlgrep_osp","6_c3",84.75,2,-0.04,0
+2023,"Venezuela",40.85,6,"C3","v2csrlgrep_osp","6_c3",41.14,6,-0.29,0
+2018,"Colombia",69.45,5,"C3","v2csrlgrep_osp","6_c3",69.55,5,-0.1,0
+2018,"El Salvador",70.79,3,"C3","v2csrlgrep_osp","6_c3",70.9,3,-0.11,0
+2018,"Mexico",69.72,4,"C3","v2csrlgrep_osp","6_c3",69.77,4,-0.05,0
+2018,"Sweden",87.89,2,"C3","v2csrlgrep_osp","6_c3",87.91,2,-0.02,0
+2018,"United States of America",88.55,1,"C3","v2csrlgrep_osp","6_c3",88.46,1,0.09,0
+2018,"Venezuela",39.03,6,"C3","v2csrlgrep_osp","6_c3",39.32,6,-0.29,0
+2013,"Colombia",69.07,4,"C3","v2csrlgrep_osp","6_c3",69.17,4,-0.1,0
+2013,"El Salvador",72.41,3,"C3","v2csrlgrep_osp","6_c3",72.47,3,-0.06,0
+2013,"Mexico",68.08,5,"C3","v2csrlgrep_osp","6_c3",68.17,5,-0.09,0
+2013,"Sweden",88.76,1,"C3","v2csrlgrep_osp","6_c3",88.78,1,-0.02,0
+2013,"United States of America",88.7,2,"C3","v2csrlgrep_osp","6_c3",88.69,2,0.01,0
+2013,"Venezuela",45.38,6,"C3","v2csrlgrep_osp","6_c3",45.6,6,-0.22,0
+2023,"Colombia",68.84,3,"C4","v2clfmove_osp","1_c4",69.19,3,-0.35,0
+2023,"El Salvador",59.8,5,"C4","v2clfmove_osp","1_c4",59.91,5,-0.11,0
+2023,"Mexico",64.74,4,"C4","v2clfmove_osp","1_c4",64.92,4,-0.18,0
+2023,"Sweden",86.69,1,"C4","v2clfmove_osp","1_c4",86.69,1,0,0
+2023,"United States of America",84.87,2,"C4","v2clfmove_osp","1_c4",84.75,2,0.12,0
+2023,"Venezuela",41.8,6,"C4","v2clfmove_osp","1_c4",41.14,6,0.66,0
+2018,"Colombia",69.2,5,"C4","v2clfmove_osp","1_c4",69.55,5,-0.35,0
+2018,"El Salvador",70.9,3,"C4","v2clfmove_osp","1_c4",70.9,3,0,0
+2018,"Mexico",69.59,4,"C4","v2clfmove_osp","1_c4",69.77,4,-0.18,0
+2018,"Sweden",87.96,2,"C4","v2clfmove_osp","1_c4",87.91,2,0.05,0
+2018,"United States of America",88.53,1,"C4","v2clfmove_osp","1_c4",88.46,1,0.07,0
+2018,"Venezuela",40.15,6,"C4","v2clfmove_osp","1_c4",39.32,6,0.83,0
+2013,"Colombia",68.78,4,"C4","v2clfmove_osp","1_c4",69.17,4,-0.39,0
+2013,"El Salvador",72.49,3,"C4","v2clfmove_osp","1_c4",72.47,3,0.02,0
+2013,"Mexico",67.86,5,"C4","v2clfmove_osp","1_c4",68.17,5,-0.31,0
+2013,"Sweden",88.79,1,"C4","v2clfmove_osp","1_c4",88.78,1,0.01,0
+2013,"United States of America",88.73,2,"C4","v2clfmove_osp","1_c4",88.69,2,0.04,0
+2013,"Venezuela",46.09,6,"C4","v2clfmove_osp","1_c4",45.6,6,0.49,0
+2023,"Colombia",69.1,3,"C4","v2cldmovem_osp","2_c4",69.19,3,-0.09,0
+2023,"El Salvador",59.82,5,"C4","v2cldmovem_osp","2_c4",59.91,5,-0.09,0
+2023,"Mexico",64.71,4,"C4","v2cldmovem_osp","2_c4",64.92,4,-0.21,0
+2023,"Sweden",86.65,1,"C4","v2cldmovem_osp","2_c4",86.69,1,-0.04,0
+2023,"United States of America",84.74,2,"C4","v2cldmovem_osp","2_c4",84.75,2,-0.01,0
+2023,"Venezuela",40.39,6,"C4","v2cldmovem_osp","2_c4",41.14,6,-0.75,0
+2018,"Colombia",69.45,5,"C4","v2cldmovem_osp","2_c4",69.55,5,-0.1,0
+2018,"El Salvador",70.88,3,"C4","v2cldmovem_osp","2_c4",70.9,3,-0.02,0
+2018,"Mexico",69.57,4,"C4","v2cldmovem_osp","2_c4",69.77,4,-0.2,0
+2018,"Sweden",87.9,2,"C4","v2cldmovem_osp","2_c4",87.91,2,-0.01,0
+2018,"United States of America",88.48,1,"C4","v2cldmovem_osp","2_c4",88.46,1,0.02,0
+2018,"Venezuela",38.58,6,"C4","v2cldmovem_osp","2_c4",39.32,6,-0.74,0
+2013,"Colombia",69.14,4,"C4","v2cldmovem_osp","2_c4",69.17,4,-0.03,0
+2013,"El Salvador",72.63,3,"C4","v2cldmovem_osp","2_c4",72.47,3,0.16,0
+2013,"Mexico",67.93,5,"C4","v2cldmovem_osp","2_c4",68.17,5,-0.24,0
+2013,"Sweden",88.77,1,"C4","v2cldmovem_osp","2_c4",88.78,1,-0.01,0
+2013,"United States of America",88.72,2,"C4","v2cldmovem_osp","2_c4",88.69,2,0.03,0
+2013,"Venezuela",45.44,6,"C4","v2cldmovem_osp","2_c4",45.6,6,-0.16,0
+2023,"Colombia",69.22,3,"C4","v2cldmovew_osp","3_c4",69.19,3,0.03,0
+2023,"El Salvador",60.13,5,"C4","v2cldmovew_osp","3_c4",59.91,5,0.22,0
+2023,"Mexico",64.79,4,"C4","v2cldmovew_osp","3_c4",64.92,4,-0.13,0
+2023,"Sweden",86.81,1,"C4","v2cldmovew_osp","3_c4",86.69,1,0.12,0
+2023,"United States of America",84.76,2,"C4","v2cldmovew_osp","3_c4",84.75,2,0.01,0
+2023,"Venezuela",40.61,6,"C4","v2cldmovew_osp","3_c4",41.14,6,-0.53,0
+2018,"Colombia",69.59,5,"C4","v2cldmovew_osp","3_c4",69.55,5,0.04,0
+2018,"El Salvador",71.13,3,"C4","v2cldmovew_osp","3_c4",70.9,3,0.23,0
+2018,"Mexico",69.61,4,"C4","v2cldmovew_osp","3_c4",69.77,4,-0.16,0
+2018,"Sweden",87.97,2,"C4","v2cldmovew_osp","3_c4",87.91,2,0.06,0
+2018,"United States of America",88.44,1,"C4","v2cldmovew_osp","3_c4",88.46,1,-0.02,0
+2018,"Venezuela",38.69,6,"C4","v2cldmovew_osp","3_c4",39.32,6,-0.63,0
+2013,"Colombia",69.23,4,"C4","v2cldmovew_osp","3_c4",69.17,4,0.06,0
+2013,"El Salvador",72.46,3,"C4","v2cldmovew_osp","3_c4",72.47,3,-0.01,0
+2013,"Mexico",68.29,5,"C4","v2cldmovew_osp","3_c4",68.17,5,0.12,0
+2013,"Sweden",88.81,1,"C4","v2cldmovew_osp","3_c4",88.78,1,0.03,0
+2013,"United States of America",88.68,2,"C4","v2cldmovew_osp","3_c4",88.69,2,-0.01,0
+2013,"Venezuela",45.54,6,"C4","v2cldmovew_osp","3_c4",45.6,6,-0.06,0
+2023,"Colombia",69.62,3,"C4","fremov","4_c4",69.19,3,0.43,0
+2023,"El Salvador",59.91,5,"C4","fremov","4_c4",59.91,5,0,0
+2023,"Mexico",65.45,4,"C4","fremov","4_c4",64.92,4,0.53,0
+2023,"Sweden",86.61,1,"C4","fremov","4_c4",86.69,1,-0.08,0
+2023,"United States of America",84.62,2,"C4","fremov","4_c4",84.75,2,-0.13,0
+2023,"Venezuela",41.78,6,"C4","fremov","4_c4",41.14,6,0.64,0
+2018,"Colombia",69.96,5,"C4","fremov","4_c4",69.55,5,0.41,0
+2018,"El Salvador",70.67,3,"C4","fremov","4_c4",70.9,3,-0.23,0
+2018,"Mexico",70.3,4,"C4","fremov","4_c4",69.77,4,0.53,0
+2018,"Sweden",87.83,2,"C4","fremov","4_c4",87.91,2,-0.08,0
+2018,"United States of America",88.38,1,"C4","fremov","4_c4",88.46,1,-0.08,0
+2018,"Venezuela",39.86,6,"C4","fremov","4_c4",39.32,6,0.54,0
+2013,"Colombia",69.54,4,"C4","fremov","4_c4",69.17,4,0.37,0
+2013,"El Salvador",72.29,3,"C4","fremov","4_c4",72.47,3,-0.18,0
+2013,"Mexico",68.57,5,"C4","fremov","4_c4",68.17,5,0.4,0
+2013,"Sweden",88.75,1,"C4","fremov","4_c4",88.78,1,-0.03,0
+2013,"United States of America",88.62,2,"C4","fremov","4_c4",88.69,2,-0.07,0
+2013,"Venezuela",45.33,6,"C4","fremov","4_c4",45.6,6,-0.27,0
+2023,"Colombia",68.53,3,"C5","v2clacfree_osp","1_c5",69.19,3,-0.66,0
+2023,"El Salvador",59.36,5,"C5","v2clacfree_osp","1_c5",59.91,5,-0.55,0
+2023,"Mexico",65.25,4,"C5","v2clacfree_osp","1_c5",64.92,4,0.33,0
+2023,"Sweden",86.19,1,"C5","v2clacfree_osp","1_c5",86.69,1,-0.5,0
+2023,"United States of America",83.94,2,"C5","v2clacfree_osp","1_c5",84.75,2,-0.81,0
+2023,"Venezuela",41.18,6,"C5","v2clacfree_osp","1_c5",41.14,6,0.04,0
+2018,"Colombia",69.31,5,"C5","v2clacfree_osp","1_c5",69.55,5,-0.24,0
+2018,"El Salvador",71.08,3,"C5","v2clacfree_osp","1_c5",70.9,3,0.18,0
+2018,"Mexico",69.95,4,"C5","v2clacfree_osp","1_c5",69.77,4,0.18,0
+2018,"Sweden",87.46,2,"C5","v2clacfree_osp","1_c5",87.91,2,-0.45,0
+2018,"United States of America",88.14,1,"C5","v2clacfree_osp","1_c5",88.46,1,-0.32,0
+2018,"Venezuela",39.02,6,"C5","v2clacfree_osp","1_c5",39.32,6,-0.3,0
+2013,"Colombia",68.85,4,"C5","v2clacfree_osp","1_c5",69.17,4,-0.32,0
+2013,"El Salvador",73,3,"C5","v2clacfree_osp","1_c5",72.47,3,0.53,0
+2013,"Mexico",68.74,5,"C5","v2clacfree_osp","1_c5",68.17,5,0.57,0
+2013,"Sweden",88.32,2,"C5","v2clacfree_osp","1_c5",88.78,1,-0.46,1
+2013,"United States of America",88.38,1,"C5","v2clacfree_osp","1_c5",88.69,2,-0.31,-1
+2013,"Venezuela",45.36,6,"C5","v2clacfree_osp","1_c5",45.6,6,-0.24,0
+2023,"Colombia",69.57,3,"C5","v2xca_academ","2_c5",69.19,3,0.38,0
+2023,"El Salvador",60.54,5,"C5","v2xca_academ","2_c5",59.91,5,0.63,0
+2023,"Mexico",64.95,4,"C5","v2xca_academ","2_c5",64.92,4,0.03,0
+2023,"Sweden",86.18,1,"C5","v2xca_academ","2_c5",86.69,1,-0.51,0
+2023,"United States of America",85.03,2,"C5","v2xca_academ","2_c5",84.75,2,0.28,0
+2023,"Venezuela",41.5,6,"C5","v2xca_academ","2_c5",41.14,6,0.36,0
+2018,"Colombia",69.73,4,"C5","v2xca_academ","2_c5",69.55,5,0.18,-1
+2018,"El Salvador",70.86,3,"C5","v2xca_academ","2_c5",70.9,3,-0.04,0
+2018,"Mexico",69.58,5,"C5","v2xca_academ","2_c5",69.77,4,-0.19,1
+2018,"Sweden",87.56,2,"C5","v2xca_academ","2_c5",87.91,2,-0.35,0
+2018,"United States of America",88.4,1,"C5","v2xca_academ","2_c5",88.46,1,-0.06,0
+2018,"Venezuela",39.67,6,"C5","v2xca_academ","2_c5",39.32,6,0.35,0
+2013,"Colombia",69.33,4,"C5","v2xca_academ","2_c5",69.17,4,0.16,0
+2013,"El Salvador",72.28,3,"C5","v2xca_academ","2_c5",72.47,3,-0.19,0
+2013,"Mexico",67.78,5,"C5","v2xca_academ","2_c5",68.17,5,-0.39,0
+2013,"Sweden",88.43,2,"C5","v2xca_academ","2_c5",88.78,1,-0.35,1
+2013,"United States of America",88.66,1,"C5","v2xca_academ","2_c5",88.69,2,-0.03,-1
+2013,"Venezuela",45.99,6,"C5","v2xca_academ","2_c5",45.6,6,0.39,0
+2023,"Colombia",69.48,3,"C5","v2cainsaut_osp","3_c5",69.19,3,0.29,0
+2023,"El Salvador",59.84,5,"C5","v2cainsaut_osp","3_c5",59.91,5,-0.07,0
+2023,"Mexico",64.56,4,"C5","v2cainsaut_osp","3_c5",64.92,4,-0.36,0
+2023,"Sweden",87.7,1,"C5","v2cainsaut_osp","3_c5",86.69,1,1.01,0
+2023,"United States of America",85.27,2,"C5","v2cainsaut_osp","3_c5",84.75,2,0.52,0
+2023,"Venezuela",40.76,6,"C5","v2cainsaut_osp","3_c5",41.14,6,-0.38,0
+2018,"Colombia",69.6,5,"C5","v2cainsaut_osp","3_c5",69.55,5,0.05,0
+2018,"El Salvador",70.76,3,"C5","v2cainsaut_osp","3_c5",70.9,3,-0.14,0
+2018,"Mexico",69.77,4,"C5","v2cainsaut_osp","3_c5",69.77,4,0,0
+2018,"Sweden",88.72,2,"C5","v2cainsaut_osp","3_c5",87.91,2,0.81,0
+2018,"United States of America",88.84,1,"C5","v2cainsaut_osp","3_c5",88.46,1,0.38,0
+2018,"Venezuela",39.26,6,"C5","v2cainsaut_osp","3_c5",39.32,6,-0.06,0
+2013,"Colombia",69.33,4,"C5","v2cainsaut_osp","3_c5",69.17,4,0.16,0
+2013,"El Salvador",72.13,3,"C5","v2cainsaut_osp","3_c5",72.47,3,-0.34,0
+2013,"Mexico",67.97,5,"C5","v2cainsaut_osp","3_c5",68.17,5,-0.2,0
+2013,"Sweden",89.58,1,"C5","v2cainsaut_osp","3_c5",88.78,1,0.8,0
+2013,"United States of America",89.03,2,"C5","v2cainsaut_osp","3_c5",88.69,2,0.34,0
+2013,"Venezuela",45.46,6,"C5","v2cainsaut_osp","3_c5",45.6,6,-0.14,0
+2023,"Colombia",68.94,3,"C6","v2mecenefm_osp","1_c6",69.19,3,-0.25,0
+2023,"El Salvador",60.38,5,"C6","v2mecenefm_osp","1_c6",59.91,5,0.47,0
+2023,"Mexico",65.01,4,"C6","v2mecenefm_osp","1_c6",64.92,4,0.09,0
+2023,"Sweden",86.61,1,"C6","v2mecenefm_osp","1_c6",86.69,1,-0.08,0
+2023,"United States of America",84.53,2,"C6","v2mecenefm_osp","1_c6",84.75,2,-0.22,0
+2023,"Venezuela",41.58,6,"C6","v2mecenefm_osp","1_c6",41.14,6,0.44,0
+2018,"Colombia",69.23,5,"C6","v2mecenefm_osp","1_c6",69.55,5,-0.32,0
+2018,"El Salvador",70.81,3,"C6","v2mecenefm_osp","1_c6",70.9,3,-0.09,0
+2018,"Mexico",69.59,4,"C6","v2mecenefm_osp","1_c6",69.77,4,-0.18,0
+2018,"Sweden",87.8,2,"C6","v2mecenefm_osp","1_c6",87.91,2,-0.11,0
+2018,"United States of America",88.44,1,"C6","v2mecenefm_osp","1_c6",88.46,1,-0.02,0
+2018,"Venezuela",39.77,6,"C6","v2mecenefm_osp","1_c6",39.32,6,0.45,0
+2013,"Colombia",68.86,4,"C6","v2mecenefm_osp","1_c6",69.17,4,-0.31,0
+2013,"El Salvador",72.43,3,"C6","v2mecenefm_osp","1_c6",72.47,3,-0.04,0
+2013,"Mexico",68.01,5,"C6","v2mecenefm_osp","1_c6",68.17,5,-0.16,0
+2013,"Sweden",88.67,1,"C6","v2mecenefm_osp","1_c6",88.78,1,-0.11,0
+2013,"United States of America",88.55,2,"C6","v2mecenefm_osp","1_c6",88.69,2,-0.14,0
+2013,"Venezuela",45.92,6,"C6","v2mecenefm_osp","1_c6",45.6,6,0.32,0
+2023,"Colombia",68.99,3,"C6","v2meslfcen_osp","2_c6",69.19,3,-0.2,0
+2023,"El Salvador",59.78,5,"C6","v2meslfcen_osp","2_c6",59.91,5,-0.13,0
+2023,"Mexico",64.8,4,"C6","v2meslfcen_osp","2_c6",64.92,4,-0.12,0
+2023,"Sweden",86.69,1,"C6","v2meslfcen_osp","2_c6",86.69,1,0,0
+2023,"United States of America",84.81,2,"C6","v2meslfcen_osp","2_c6",84.75,2,0.06,0
+2023,"Venezuela",41.13,6,"C6","v2meslfcen_osp","2_c6",41.14,6,-0.01,0
+2018,"Colombia",69.36,5,"C6","v2meslfcen_osp","2_c6",69.55,5,-0.19,0
+2018,"El Salvador",70.71,3,"C6","v2meslfcen_osp","2_c6",70.9,3,-0.19,0
+2018,"Mexico",69.52,4,"C6","v2meslfcen_osp","2_c6",69.77,4,-0.25,0
+2018,"Sweden",87.95,2,"C6","v2meslfcen_osp","2_c6",87.91,2,0.04,0
+2018,"United States of America",88.46,1,"C6","v2meslfcen_osp","2_c6",88.46,1,0,0
+2018,"Venezuela",39.26,6,"C6","v2meslfcen_osp","2_c6",39.32,6,-0.06,0
+2013,"Colombia",68.95,4,"C6","v2meslfcen_osp","2_c6",69.17,4,-0.22,0
+2013,"El Salvador",72.17,3,"C6","v2meslfcen_osp","2_c6",72.47,3,-0.3,0
+2013,"Mexico",68.09,5,"C6","v2meslfcen_osp","2_c6",68.17,5,-0.08,0
+2013,"Sweden",88.77,1,"C6","v2meslfcen_osp","2_c6",88.78,1,-0.01,0
+2013,"United States of America",88.63,2,"C6","v2meslfcen_osp","2_c6",88.69,2,-0.06,0
+2013,"Venezuela",45.53,6,"C6","v2meslfcen_osp","2_c6",45.6,6,-0.07,0
+2023,"Colombia",68.92,3,"C6","v2x_cspart","3_c6",69.19,3,-0.27,0
+2023,"El Salvador",59.84,5,"C6","v2x_cspart","3_c6",59.91,5,-0.07,0
+2023,"Mexico",64.89,4,"C6","v2x_cspart","3_c6",64.92,4,-0.03,0
+2023,"Sweden",86.62,1,"C6","v2x_cspart","3_c6",86.69,1,-0.07,0
+2023,"United States of America",84.51,2,"C6","v2x_cspart","3_c6",84.75,2,-0.24,0
+2023,"Venezuela",41.08,6,"C6","v2x_cspart","3_c6",41.14,6,-0.06,0
+2018,"Colombia",69.21,5,"C6","v2x_cspart","3_c6",69.55,5,-0.34,0
+2018,"El Salvador",70.69,3,"C6","v2x_cspart","3_c6",70.9,3,-0.21,0
+2018,"Mexico",69.67,4,"C6","v2x_cspart","3_c6",69.77,4,-0.1,0
+2018,"Sweden",87.85,2,"C6","v2x_cspart","3_c6",87.91,2,-0.06,0
+2018,"United States of America",88.23,1,"C6","v2x_cspart","3_c6",88.46,1,-0.23,0
+2018,"Venezuela",39.21,6,"C6","v2x_cspart","3_c6",39.32,6,-0.11,0
+2013,"Colombia",68.94,4,"C6","v2x_cspart","3_c6",69.17,4,-0.23,0
+2013,"El Salvador",72.32,3,"C6","v2x_cspart","3_c6",72.47,3,-0.15,0
+2013,"Mexico",68.1,5,"C6","v2x_cspart","3_c6",68.17,5,-0.07,0
+2013,"Sweden",88.72,1,"C6","v2x_cspart","3_c6",88.78,1,-0.06,0
+2013,"United States of America",88.5,2,"C6","v2x_cspart","3_c6",88.69,2,-0.19,0
+2013,"Venezuela",45.46,6,"C6","v2x_cspart","3_c6",45.6,6,-0.14,0
+2023,"Colombia",69.24,3,"C6","v2clkill_osp","4_c6",69.19,3,0.05,0
+2023,"El Salvador",59.41,5,"C6","v2clkill_osp","4_c6",59.91,5,-0.5,0
+2023,"Mexico",64.65,4,"C6","v2clkill_osp","4_c6",64.92,4,-0.27,0
+2023,"Sweden",86.55,1,"C6","v2clkill_osp","4_c6",86.69,1,-0.14,0
+2023,"United States of America",84.52,2,"C6","v2clkill_osp","4_c6",84.75,2,-0.23,0
+2023,"Venezuela",41,6,"C6","v2clkill_osp","4_c6",41.14,6,-0.14,0
+2018,"Colombia",69.74,4,"C6","v2clkill_osp","4_c6",69.55,5,0.19,-1
+2018,"El Salvador",70.61,3,"C6","v2clkill_osp","4_c6",70.9,3,-0.29,0
+2018,"Mexico",69.62,5,"C6","v2clkill_osp","4_c6",69.77,4,-0.15,1
+2018,"Sweden",87.79,2,"C6","v2clkill_osp","4_c6",87.91,2,-0.12,0
+2018,"United States of America",88.23,1,"C6","v2clkill_osp","4_c6",88.46,1,-0.23,0
+2018,"Venezuela",39.17,6,"C6","v2clkill_osp","4_c6",39.32,6,-0.15,0
+2013,"Colombia",69.19,4,"C6","v2clkill_osp","4_c6",69.17,4,0.02,0
+2013,"El Salvador",72.14,3,"C6","v2clkill_osp","4_c6",72.47,3,-0.33,0
+2013,"Mexico",68,5,"C6","v2clkill_osp","4_c6",68.17,5,-0.17,0
+2013,"Sweden",88.67,1,"C6","v2clkill_osp","4_c6",88.78,1,-0.11,0
+2013,"United States of America",88.51,2,"C6","v2clkill_osp","4_c6",88.69,2,-0.18,0
+2013,"Venezuela",45.24,6,"C6","v2clkill_osp","4_c6",45.6,6,-0.36,0
+2023,"Colombia",69.67,3,"C6","v2catrauni_osp","5_c6",69.19,3,0.48,0
+2023,"El Salvador",60.05,5,"C6","v2catrauni_osp","5_c6",59.91,5,0.14,0
+2023,"Mexico",65.18,4,"C6","v2catrauni_osp","5_c6",64.92,4,0.26,0
+2023,"Sweden",86.74,1,"C6","v2catrauni_osp","5_c6",86.69,1,0.05,0
+2023,"United States of America",85.23,2,"C6","v2catrauni_osp","5_c6",84.75,2,0.48,0
+2023,"Venezuela",41.04,6,"C6","v2catrauni_osp","5_c6",41.14,6,-0.1,0
+2018,"Colombia",69.86,5,"C6","v2catrauni_osp","5_c6",69.55,5,0.31,0
+2018,"El Salvador",71.23,3,"C6","v2catrauni_osp","5_c6",70.9,3,0.33,0
+2018,"Mexico",70.21,4,"C6","v2catrauni_osp","5_c6",69.77,4,0.44,0
+2018,"Sweden",87.97,2,"C6","v2catrauni_osp","5_c6",87.91,2,0.06,0
+2018,"United States of America",88.98,1,"C6","v2catrauni_osp","5_c6",88.46,1,0.52,0
+2018,"Venezuela",39.25,6,"C6","v2catrauni_osp","5_c6",39.32,6,-0.07,0
+2013,"Colombia",69.55,4,"C6","v2catrauni_osp","5_c6",69.17,4,0.38,0
+2013,"El Salvador",72.85,3,"C6","v2catrauni_osp","5_c6",72.47,3,0.38,0
+2013,"Mexico",68.61,5,"C6","v2catrauni_osp","5_c6",68.17,5,0.44,0
+2013,"Sweden",88.85,2,"C6","v2catrauni_osp","5_c6",88.78,1,0.07,1
+2013,"United States of America",89.26,1,"C6","v2catrauni_osp","5_c6",88.69,2,0.57,-1
+2013,"Venezuela",45.68,6,"C6","v2catrauni_osp","5_c6",45.6,6,0.08,0
+2023,"Colombia",69.22,3,"C6","Gvt powers limited leg","6_c6",69.19,3,0.03,0
+2023,"El Salvador",59.8,5,"C6","Gvt powers limited leg","6_c6",59.91,5,-0.11,0
+2023,"Mexico",64.94,4,"C6","Gvt powers limited leg","6_c6",64.92,4,0.02,0
+2023,"Sweden",86.79,1,"C6","Gvt powers limited leg","6_c6",86.69,1,0.1,0
+2023,"United States of America",84.89,2,"C6","Gvt powers limited leg","6_c6",84.75,2,0.14,0
+2023,"Venezuela",41.15,6,"C6","Gvt powers limited leg","6_c6",41.14,6,0.01,0
+2018,"Colombia",69.57,5,"C6","Gvt powers limited leg","6_c6",69.55,5,0.02,0
+2018,"El Salvador",70.95,3,"C6","Gvt powers limited leg","6_c6",70.9,3,0.05,0
+2018,"Mexico",69.78,4,"C6","Gvt powers limited leg","6_c6",69.77,4,0.01,0
+2018,"Sweden",88.01,2,"C6","Gvt powers limited leg","6_c6",87.91,2,0.1,0
+2018,"United States of America",88.44,1,"C6","Gvt powers limited leg","6_c6",88.46,1,-0.02,0
+2018,"Venezuela",39.41,6,"C6","Gvt powers limited leg","6_c6",39.32,6,0.09,0
+2013,"Colombia",69.21,4,"C6","Gvt powers limited leg","6_c6",69.17,4,0.04,0
+2013,"El Salvador",72.4,3,"C6","Gvt powers limited leg","6_c6",72.47,3,-0.07,0
+2013,"Mexico",67.97,5,"C6","Gvt powers limited leg","6_c6",68.17,5,-0.2,0
+2013,"Sweden",88.81,1,"C6","Gvt powers limited leg","6_c6",88.78,1,0.03,0
+2013,"United States of America",88.65,2,"C6","Gvt powers limited leg","6_c6",88.69,2,-0.04,0
+2013,"Venezuela",45.78,6,"C6","Gvt powers limited leg","6_c6",45.6,6,0.18,0
+2023,"Colombia",69.17,3,"C6","Contrap_jud_ejec","7_c6",69.19,3,-0.02,0
+2023,"El Salvador",60.05,5,"C6","Contrap_jud_ejec","7_c6",59.91,5,0.14,0
+2023,"Mexico",65.01,4,"C6","Contrap_jud_ejec","7_c6",64.92,4,0.09,0
+2023,"Sweden",86.69,1,"C6","Contrap_jud_ejec","7_c6",86.69,1,0,0
+2023,"United States of America",84.77,2,"C6","Contrap_jud_ejec","7_c6",84.75,2,0.02,0
+2023,"Venezuela",41.48,6,"C6","Contrap_jud_ejec","7_c6",41.14,6,0.34,0
+2018,"Colombia",69.48,5,"C6","Contrap_jud_ejec","7_c6",69.55,5,-0.07,0
+2018,"El Salvador",71.06,3,"C6","Contrap_jud_ejec","7_c6",70.9,3,0.16,0
+2018,"Mexico",69.86,4,"C6","Contrap_jud_ejec","7_c6",69.77,4,0.09,0
+2018,"Sweden",87.91,2,"C6","Contrap_jud_ejec","7_c6",87.91,2,0,0
+2018,"United States of America",88.46,1,"C6","Contrap_jud_ejec","7_c6",88.46,1,0,0
+2018,"Venezuela",39.62,6,"C6","Contrap_jud_ejec","7_c6",39.32,6,0.3,0
+2013,"Colombia",69.16,4,"C6","Contrap_jud_ejec","7_c6",69.17,4,-0.01,0
+2013,"El Salvador",72.66,3,"C6","Contrap_jud_ejec","7_c6",72.47,3,0.19,0
+2013,"Mexico",68.25,5,"C6","Contrap_jud_ejec","7_c6",68.17,5,0.08,0
+2013,"Sweden",88.76,1,"C6","Contrap_jud_ejec","7_c6",88.78,1,-0.02,0
+2013,"United States of America",88.69,2,"C6","Contrap_jud_ejec","7_c6",88.69,2,0,0
+2013,"Venezuela",45.89,6,"C6","Contrap_jud_ejec","7_c6",45.6,6,0.29,0
+2023,"Colombia",69.39,3,"C6","prep_edu","8_c6",69.19,3,0.2,0
+2023,"El Salvador",60.01,5,"C6","prep_edu","8_c6",59.91,5,0.1,0
+2023,"Mexico",64.9,4,"C6","prep_edu","8_c6",64.92,4,-0.02,0
+2023,"Sweden",86.83,1,"C6","prep_edu","8_c6",86.69,1,0.14,0
+2023,"United States of America",84.73,2,"C6","prep_edu","8_c6",84.75,2,-0.02,0
+2023,"Venezuela",40.69,6,"C6","prep_edu","8_c6",41.14,6,-0.45,0
+2018,"Colombia",69.93,4,"C6","prep_edu","8_c6",69.55,5,0.38,-1
+2018,"El Salvador",71.1,3,"C6","prep_edu","8_c6",70.9,3,0.2,0
+2018,"Mexico",69.87,5,"C6","prep_edu","8_c6",69.77,4,0.1,1
+2018,"Sweden",88.02,2,"C6","prep_edu","8_c6",87.91,2,0.11,0
+2018,"United States of America",88.45,1,"C6","prep_edu","8_c6",88.46,1,-0.01,0
+2018,"Venezuela",38.85,6,"C6","prep_edu","8_c6",39.32,6,-0.47,0
+2013,"Colombia",69.5,4,"C6","prep_edu","8_c6",69.17,4,0.33,0
+2013,"El Salvador",72.77,3,"C6","prep_edu","8_c6",72.47,3,0.3,0
+2013,"Mexico",68.29,5,"C6","prep_edu","8_c6",68.17,5,0.12,0
+2013,"Sweden",88.97,1,"C6","prep_edu","8_c6",88.78,1,0.19,0
+2013,"United States of America",88.73,2,"C6","prep_edu","8_c6",88.69,2,0.04,0
+2013,"Venezuela",45.3,6,"C6","prep_edu","8_c6",45.6,6,-0.3,0
+2023,"Colombia",67.23,3,"C7","Ei Credit market regulation","1_c7",69.19,3,-1.96,0
+2023,"El Salvador",58.21,5,"C7","Ei Credit market regulation","1_c7",59.91,5,-1.7,0
+2023,"Mexico",63.18,4,"C7","Ei Credit market regulation","1_c7",64.92,4,-1.74,0
+2023,"Sweden",84.74,1,"C7","Ei Credit market regulation","1_c7",86.69,1,-1.95,0
+2023,"United States of America",84.37,2,"C7","Ei Credit market regulation","1_c7",84.75,2,-0.38,0
+2023,"Venezuela",39.4,6,"C7","Ei Credit market regulation","1_c7",41.14,6,-1.74,0
+2018,"Colombia",67.51,5,"C7","Ei Credit market regulation","1_c7",69.55,5,-2.04,0
+2018,"El Salvador",69.13,3,"C7","Ei Credit market regulation","1_c7",70.9,3,-1.77,0
+2018,"Mexico",67.82,4,"C7","Ei Credit market regulation","1_c7",69.77,4,-1.95,0
+2018,"Sweden",86.31,2,"C7","Ei Credit market regulation","1_c7",87.91,2,-1.6,0
+2018,"United States of America",87.89,1,"C7","Ei Credit market regulation","1_c7",88.46,1,-0.57,0
+2018,"Venezuela",38.04,6,"C7","Ei Credit market regulation","1_c7",39.32,6,-1.28,0
+2013,"Colombia",67.49,4,"C7","Ei Credit market regulation","1_c7",69.17,4,-1.68,0
+2013,"El Salvador",70.96,3,"C7","Ei Credit market regulation","1_c7",72.47,3,-1.51,0
+2013,"Mexico",66.43,5,"C7","Ei Credit market regulation","1_c7",68.17,5,-1.74,0
+2013,"Sweden",87.19,2,"C7","Ei Credit market regulation","1_c7",88.78,1,-1.59,1
+2013,"United States of America",88.17,1,"C7","Ei Credit market regulation","1_c7",88.69,2,-0.52,-1
+2013,"Venezuela",44.43,6,"C7","Ei Credit market regulation","1_c7",45.6,6,-1.17,0
+2023,"Colombia",70.07,3,"C7","Eii Labor market regulations","2_c7",69.19,3,0.88,0
+2023,"El Salvador",60.11,5,"C7","Eii Labor market regulations","2_c7",59.91,5,0.2,0
+2023,"Mexico",65.61,4,"C7","Eii Labor market regulations","2_c7",64.92,4,0.69,0
+2023,"Sweden",88.7,1,"C7","Eii Labor market regulations","2_c7",86.69,1,2.01,0
+2023,"United States of America",84.39,2,"C7","Eii Labor market regulations","2_c7",84.75,2,-0.36,0
+2023,"Venezuela",41.48,6,"C7","Eii Labor market regulations","2_c7",41.14,6,0.34,0
+2018,"Colombia",70.54,5,"C7","Eii Labor market regulations","2_c7",69.55,5,0.99,0
+2018,"El Salvador",71.28,3,"C7","Eii Labor market regulations","2_c7",70.9,3,0.38,0
+2018,"Mexico",70.74,4,"C7","Eii Labor market regulations","2_c7",69.77,4,0.97,0
+2018,"Sweden",89.76,1,"C7","Eii Labor market regulations","2_c7",87.91,2,1.85,-1
+2018,"United States of America",88.28,2,"C7","Eii Labor market regulations","2_c7",88.46,1,-0.18,1
+2018,"Venezuela",39.45,6,"C7","Eii Labor market regulations","2_c7",39.32,6,0.13,0
+2013,"Colombia",70.18,4,"C7","Eii Labor market regulations","2_c7",69.17,4,1.01,0
+2013,"El Salvador",72.75,3,"C7","Eii Labor market regulations","2_c7",72.47,3,0.28,0
+2013,"Mexico",69.14,5,"C7","Eii Labor market regulations","2_c7",68.17,5,0.97,0
+2013,"Sweden",90.46,1,"C7","Eii Labor market regulations","2_c7",88.78,1,1.68,0
+2013,"United States of America",88.36,2,"C7","Eii Labor market regulations","2_c7",88.69,2,-0.33,0
+2013,"Venezuela",45.74,6,"C7","Eii Labor market regulations","2_c7",45.6,6,0.14,0
+2023,"Colombia",70.28,3,"C7","Eiii Business regulation","3_c7",69.19,3,1.09,0
+2023,"El Salvador",61.43,5,"C7","Eiii Business regulation","3_c7",59.91,5,1.52,0
+2023,"Mexico",65.97,4,"C7","Eiii Business regulation","3_c7",64.92,4,1.05,0
+2023,"Sweden",86.63,1,"C7","Eiii Business regulation","3_c7",86.69,1,-0.06,0
+2023,"United States of America",85.49,2,"C7","Eiii Business regulation","3_c7",84.75,2,0.74,0
+2023,"Venezuela",42.55,6,"C7","Eiii Business regulation","3_c7",41.14,6,1.41,0
+2018,"Colombia",70.6,5,"C7","Eiii Business regulation","3_c7",69.55,5,1.05,0
+2018,"El Salvador",72.28,3,"C7","Eiii Business regulation","3_c7",70.9,3,1.38,0
+2018,"Mexico",70.74,4,"C7","Eiii Business regulation","3_c7",69.77,4,0.97,0
+2018,"Sweden",87.67,2,"C7","Eiii Business regulation","3_c7",87.91,2,-0.24,0
+2018,"United States of America",89.21,1,"C7","Eiii Business regulation","3_c7",88.46,1,0.75,0
+2018,"Venezuela",40.47,6,"C7","Eiii Business regulation","3_c7",39.32,6,1.15,0
+2013,"Colombia",69.84,4,"C7","Eiii Business regulation","3_c7",69.17,4,0.67,0
+2013,"El Salvador",73.7,3,"C7","Eiii Business regulation","3_c7",72.47,3,1.23,0
+2013,"Mexico",68.93,5,"C7","Eiii Business regulation","3_c7",68.17,5,0.76,0
+2013,"Sweden",88.67,2,"C7","Eiii Business regulation","3_c7",88.78,1,-0.11,1
+2013,"United States of America",89.54,1,"C7","Eiii Business regulation","3_c7",88.69,2,0.85,-1
+2013,"Venezuela",46.64,6,"C7","Eiii Business regulation","3_c7",45.6,6,1.04,0
+2023,"Colombia",69.28,3,"C8","C Sound Money","1_c8",69.19,3,0.09,0
+2023,"El Salvador",59.35,5,"C8","C Sound Money","1_c8",59.91,5,-0.56,0
+2023,"Mexico",64.98,4,"C8","C Sound Money","1_c8",64.92,4,0.06,0
+2023,"Sweden",86.19,1,"C8","C Sound Money","1_c8",86.69,1,-0.5,0
+2023,"United States of America",84.54,2,"C8","C Sound Money","1_c8",84.75,2,-0.21,0
+2023,"Venezuela",42.26,6,"C8","C Sound Money","1_c8",41.14,6,1.12,0
+2018,"Colombia",69.19,5,"C8","C Sound Money","1_c8",69.55,5,-0.36,0
+2018,"El Salvador",70.27,3,"C8","C Sound Money","1_c8",70.9,3,-0.63,0
+2018,"Mexico",69.8,4,"C8","C Sound Money","1_c8",69.77,4,0.03,0
+2018,"Sweden",87.13,2,"C8","C Sound Money","1_c8",87.91,2,-0.78,0
+2018,"United States of America",88.08,1,"C8","C Sound Money","1_c8",88.46,1,-0.38,0
+2018,"Venezuela",40.36,6,"C8","C Sound Money","1_c8",39.32,6,1.04,0
+2013,"Colombia",68.93,4,"C8","C Sound Money","1_c8",69.17,4,-0.24,0
+2013,"El Salvador",71.93,3,"C8","C Sound Money","1_c8",72.47,3,-0.54,0
+2013,"Mexico",68.05,5,"C8","C Sound Money","1_c8",68.17,5,-0.12,0
+2013,"Sweden",87.83,2,"C8","C Sound Money","1_c8",88.78,1,-0.95,1
+2013,"United States of America",88.24,1,"C8","C Sound Money","1_c8",88.69,2,-0.45,-1
+2013,"Venezuela",46.28,6,"C8","C Sound Money","1_c8",45.6,6,0.68,0
+2023,"Colombia",69.25,3,"C8","D Freedom to trade internationally","2_c8",69.19,3,0.06,0
+2023,"El Salvador",59.82,5,"C8","D Freedom to trade internationally","2_c8",59.91,5,-0.09,0
+2023,"Mexico",64.78,4,"C8","D Freedom to trade internationally","2_c8",64.92,4,-0.14,0
+2023,"Sweden",86.17,1,"C8","D Freedom to trade internationally","2_c8",86.69,1,-0.52,0
+2023,"United States of America",84.95,2,"C8","D Freedom to trade internationally","2_c8",84.75,2,0.2,0
+2023,"Venezuela",40.35,6,"C8","D Freedom to trade internationally","2_c8",41.14,6,-0.79,0
+2018,"Colombia",69.71,4,"C8","D Freedom to trade internationally","2_c8",69.55,5,0.16,-1
+2018,"El Salvador",71.03,3,"C8","D Freedom to trade internationally","2_c8",70.9,3,0.13,0
+2018,"Mexico",69.7,5,"C8","D Freedom to trade internationally","2_c8",69.77,4,-0.07,1
+2018,"Sweden",87.52,2,"C8","D Freedom to trade internationally","2_c8",87.91,2,-0.39,0
+2018,"United States of America",88.74,1,"C8","D Freedom to trade internationally","2_c8",88.46,1,0.28,0
+2018,"Venezuela",38.39,6,"C8","D Freedom to trade internationally","2_c8",39.32,6,-0.93,0
+2013,"Colombia",69.1,4,"C8","D Freedom to trade internationally","2_c8",69.17,4,-0.07,0
+2013,"El Salvador",72.79,3,"C8","D Freedom to trade internationally","2_c8",72.47,3,0.32,0
+2013,"Mexico",68.18,5,"C8","D Freedom to trade internationally","2_c8",68.17,5,0.01,0
+2013,"Sweden",88.54,2,"C8","D Freedom to trade internationally","2_c8",88.78,1,-0.24,1
+2013,"United States of America",88.9,1,"C8","D Freedom to trade internationally","2_c8",88.69,2,0.21,-1
+2013,"Venezuela",45.67,6,"C8","D Freedom to trade internationally","2_c8",45.6,6,0.07,0
+2023,"Colombia",69.19,3,"C8","A Size of Government","3_c8",69.19,3,0,0
+2023,"El Salvador",59.91,5,"C8","A Size of Government","3_c8",59.91,5,0,0
+2023,"Mexico",64.79,4,"C8","A Size of Government","3_c8",64.92,4,-0.13,0
+2023,"Sweden",87.99,1,"C8","A Size of Government","3_c8",86.69,1,1.3,0
+2023,"United States of America",85.33,2,"C8","A Size of Government","3_c8",84.75,2,0.58,0
+2023,"Venezuela",40.53,6,"C8","A Size of Government","3_c8",41.14,6,-0.61,0
+2018,"Colombia",69.85,4,"C8","A Size of Government","3_c8",69.55,5,0.3,-1
+2018,"El Salvador",70.79,3,"C8","A Size of Government","3_c8",70.9,3,-0.11,0
+2018,"Mexico",69.58,5,"C8","A Size of Government","3_c8",69.77,4,-0.19,1
+2018,"Sweden",89.28,1,"C8","A Size of Government","3_c8",87.91,2,1.37,-1
+2018,"United States of America",89.06,2,"C8","A Size of Government","3_c8",88.46,1,0.6,1
+2018,"Venezuela",38.73,6,"C8","A Size of Government","3_c8",39.32,6,-0.59,0
+2013,"Colombia",69.68,4,"C8","A Size of Government","3_c8",69.17,4,0.51,0
+2013,"El Salvador",72.47,3,"C8","A Size of Government","3_c8",72.47,3,0,0
+2013,"Mexico",68.15,5,"C8","A Size of Government","3_c8",68.17,5,-0.02,0
+2013,"Sweden",90.15,1,"C8","A Size of Government","3_c8",88.78,1,1.37,0
+2013,"United States of America",89.45,2,"C8","A Size of Government","3_c8",88.69,2,0.76,0
+2013,"Venezuela",45.03,6,"C8","A Size of Government","3_c8",45.6,6,-0.57,0
+2023,"Colombia",69.04,3,"C8","5D Freedom to enter markets and compete","4_c8",69.19,3,-0.15,0
+2023,"El Salvador",60.59,5,"C8","5D Freedom to enter markets and compete","4_c8",59.91,5,0.68,0
+2023,"Mexico",65.13,4,"C8","5D Freedom to enter markets and compete","4_c8",64.92,4,0.21,0
+2023,"Sweden",86.41,1,"C8","5D Freedom to enter markets and compete","4_c8",86.69,1,-0.28,0
+2023,"United States of America",84.17,2,"C8","5D Freedom to enter markets and compete","4_c8",84.75,2,-0.58,0
+2023,"Venezuela",41.43,6,"C8","5D Freedom to enter markets and compete","4_c8",41.14,6,0.29,0
+2018,"Colombia",69.44,5,"C8","5D Freedom to enter markets and compete","4_c8",69.55,5,-0.11,0
+2018,"El Salvador",71.5,3,"C8","5D Freedom to enter markets and compete","4_c8",70.9,3,0.6,0
+2018,"Mexico",69.98,4,"C8","5D Freedom to enter markets and compete","4_c8",69.77,4,0.21,0
+2018,"Sweden",87.73,2,"C8","5D Freedom to enter markets and compete","4_c8",87.91,2,-0.18,0
+2018,"United States of America",87.96,1,"C8","5D Freedom to enter markets and compete","4_c8",88.46,1,-0.5,0
+2018,"Venezuela",39.79,6,"C8","5D Freedom to enter markets and compete","4_c8",39.32,6,0.47,0
+2013,"Colombia",68.98,4,"C8","5D Freedom to enter markets and compete","4_c8",69.17,4,-0.19,0
+2013,"El Salvador",72.68,3,"C8","5D Freedom to enter markets and compete","4_c8",72.47,3,0.21,0
+2013,"Mexico",68.29,5,"C8","5D Freedom to enter markets and compete","4_c8",68.17,5,0.12,0
+2013,"Sweden",88.59,1,"C8","5D Freedom to enter markets and compete","4_c8",88.78,1,-0.19,0
+2013,"United States of America",88.17,2,"C8","5D Freedom to enter markets and compete","4_c8",88.69,2,-0.52,0
+2013,"Venezuela",45.42,6,"C8","5D Freedom to enter markets and compete","4_c8",45.6,6,-0.18,0
+2023,"Colombia",69.75,3,"C9","Biii  Property rights","1_c9",69.19,3,0.56,0
+2023,"El Salvador",60.46,5,"C9","Biii  Property rights","1_c9",59.91,5,0.55,0
+2023,"Mexico",65.34,4,"C9","Biii  Property rights","1_c9",64.92,4,0.42,0
+2023,"Sweden",86.74,1,"C9","Biii  Property rights","1_c9",86.69,1,0.05,0
+2023,"United States of America",84.59,2,"C9","Biii  Property rights","1_c9",84.75,2,-0.16,0
+2023,"Venezuela",42.8,6,"C9","Biii  Property rights","1_c9",41.14,6,1.66,0
+2018,"Colombia",70.23,4,"C9","Biii  Property rights","1_c9",69.55,5,0.68,-1
+2018,"El Salvador",71.48,3,"C9","Biii  Property rights","1_c9",70.9,3,0.58,0
+2018,"Mexico",69.85,5,"C9","Biii  Property rights","1_c9",69.77,4,0.08,1
+2018,"Sweden",88.03,2,"C9","Biii  Property rights","1_c9",87.91,2,0.12,0
+2018,"United States of America",88.37,1,"C9","Biii  Property rights","1_c9",88.46,1,-0.09,0
+2018,"Venezuela",41.18,6,"C9","Biii  Property rights","1_c9",39.32,6,1.86,0
+2013,"Colombia",69.79,4,"C9","Biii  Property rights","1_c9",69.17,4,0.62,0
+2013,"El Salvador",73.36,3,"C9","Biii  Property rights","1_c9",72.47,3,0.89,0
+2013,"Mexico",67.97,5,"C9","Biii  Property rights","1_c9",68.17,5,-0.2,0
+2013,"Sweden",88.78,1,"C9","Biii  Property rights","1_c9",88.78,1,0,0
+2013,"United States of America",88.61,2,"C9","Biii  Property rights","1_c9",88.69,2,-0.08,0
+2013,"Venezuela",47.36,6,"C9","Biii  Property rights","1_c9",45.6,6,1.76,0
+2023,"Colombia",67.55,3,"C9","Giii Inheritance Rights","2_c9",69.19,3,-1.64,0
+2023,"El Salvador",59.21,5,"C9","Giii Inheritance Rights","2_c9",59.91,5,-0.7,0
+2023,"Mexico",64.27,4,"C9","Giii Inheritance Rights","2_c9",64.92,4,-0.65,0
+2023,"Sweden",86.19,1,"C9","Giii Inheritance Rights","2_c9",86.69,1,-0.5,0
+2023,"United States of America",84.05,2,"C9","Giii Inheritance Rights","2_c9",84.75,2,-0.7,0
+2023,"Venezuela",38.76,6,"C9","Giii Inheritance Rights","2_c9",41.14,6,-2.38,0
+2018,"Colombia",68.04,5,"C9","Giii Inheritance Rights","2_c9",69.55,5,-1.51,0
+2018,"El Salvador",70.24,3,"C9","Giii Inheritance Rights","2_c9",70.9,3,-0.66,0
+2018,"Mexico",69.34,4,"C9","Giii Inheritance Rights","2_c9",69.77,4,-0.43,0
+2018,"Sweden",87.48,2,"C9","Giii Inheritance Rights","2_c9",87.91,2,-0.43,0
+2018,"United States of America",87.83,1,"C9","Giii Inheritance Rights","2_c9",88.46,1,-0.63,0
+2018,"Venezuela",36.96,6,"C9","Giii Inheritance Rights","2_c9",39.32,6,-2.36,0
+2013,"Colombia",67.52,5,"C9","Giii Inheritance Rights","2_c9",69.17,4,-1.65,1
+2013,"El Salvador",70.99,3,"C9","Giii Inheritance Rights","2_c9",72.47,3,-1.48,0
+2013,"Mexico",68.51,4,"C9","Giii Inheritance Rights","2_c9",68.17,5,0.34,-1
+2013,"Sweden",88.29,1,"C9","Giii Inheritance Rights","2_c9",88.78,1,-0.49,0
+2013,"United States of America",87.99,2,"C9","Giii Inheritance Rights","2_c9",88.69,2,-0.7,0
+2013,"Venezuela",43.11,6,"C9","Giii Inheritance Rights","2_c9",45.6,6,-2.49,0
+2023,"Colombia",69.5,3,"C9","realprop_contr","3_c9",69.19,3,0.31,0
+2023,"El Salvador",59.37,5,"C9","realprop_contr","3_c9",59.91,5,-0.54,0
+2023,"Mexico",64.54,4,"C9","realprop_contr","3_c9",64.92,4,-0.38,0
+2023,"Sweden",86.65,1,"C9","realprop_contr","3_c9",86.69,1,-0.04,0
+2023,"United States of America",85.19,2,"C9","realprop_contr","3_c9",84.75,2,0.44,0
+2023,"Venezuela",40.65,6,"C9","realprop_contr","3_c9",41.14,6,-0.49,0
+2018,"Colombia",69.88,4,"C9","realprop_contr","3_c9",69.55,5,0.33,-1
+2018,"El Salvador",70.42,3,"C9","realprop_contr","3_c9",70.9,3,-0.48,0
+2018,"Mexico",69.5,5,"C9","realprop_contr","3_c9",69.77,4,-0.27,1
+2018,"Sweden",87.94,2,"C9","realprop_contr","3_c9",87.91,2,0.03,0
+2018,"United States of America",88.97,1,"C9","realprop_contr","3_c9",88.46,1,0.51,0
+2018,"Venezuela",39.06,6,"C9","realprop_contr","3_c9",39.32,6,-0.26,0
+2013,"Colombia",69.37,4,"C9","realprop_contr","3_c9",69.17,4,0.2,0
+2013,"El Salvador",72.23,3,"C9","realprop_contr","3_c9",72.47,3,-0.24,0
+2013,"Mexico",67.36,5,"C9","realprop_contr","3_c9",68.17,5,-0.81,0
+2013,"Sweden",88.67,2,"C9","realprop_contr","3_c9",88.78,1,-0.11,1
+2013,"United States of America",89.12,1,"C9","realprop_contr","3_c9",88.69,2,0.43,-1
+2013,"Venezuela",45.27,6,"C9","realprop_contr","3_c9",45.6,6,-0.33,0
+2023,"Colombia",69.97,3,"C9","IPRI","4_c9",69.19,3,0.78,0
+2023,"El Salvador",60.63,5,"C9","IPRI","4_c9",59.91,5,0.72,0
+2023,"Mexico",65.55,4,"C9","IPRI","4_c9",64.92,4,0.63,0
+2023,"Sweden",87.18,1,"C9","IPRI","4_c9",86.69,1,0.49,0
+2023,"United States of America",85.15,2,"C9","IPRI","4_c9",84.75,2,0.4,0
+2023,"Venezuela",42.37,6,"C9","IPRI","4_c9",41.14,6,1.23,0
+2018,"Colombia",70.03,5,"C9","IPRI","4_c9",69.55,5,0.48,0
+2018,"El Salvador",71.45,3,"C9","IPRI","4_c9",70.9,3,0.55,0
+2018,"Mexico",70.37,4,"C9","IPRI","4_c9",69.77,4,0.6,0
+2018,"Sweden",88.2,2,"C9","IPRI","4_c9",87.91,2,0.29,0
+2018,"United States of America",88.67,1,"C9","IPRI","4_c9",88.46,1,0.21,0
+2018,"Venezuela",40.08,6,"C9","IPRI","4_c9",39.32,6,0.76,0
+2013,"Colombia",70.01,4,"C9","IPRI","4_c9",69.17,4,0.84,0
+2013,"El Salvador",73.3,3,"C9","IPRI","4_c9",72.47,3,0.83,0
+2013,"Mexico",68.81,5,"C9","IPRI","4_c9",68.17,5,0.64,0
+2013,"Sweden",89.37,1,"C9","IPRI","4_c9",88.78,1,0.59,0
+2013,"United States of America",89.04,2,"C9","IPRI","4_c9",88.69,2,0.35,0
+2013,"Venezuela",46.65,6,"C9","IPRI","4_c9",45.6,6,1.05,0
