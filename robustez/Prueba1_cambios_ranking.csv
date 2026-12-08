@@ -1,0 +1,47 @@
+"year","country","nombre_corto","rank_base","rank","dif_puntos"
+2013,"Sweden","6_c1",1,2,-0.02
+2013,"United States of America","6_c1",2,1,0.13
+2013,"Sweden","9_c1",1,2,-0.06
+2013,"United States of America","9_c1",2,1,0.05
+2018,"Colombia","2_c2",5,4,0.89
+2018,"Mexico","2_c2",4,5,0.63
+2018,"Colombia","3_c2",5,4,-0.36
+2018,"Mexico","3_c2",4,5,-0.62
+2013,"Colombia","1_c5",4,5,-0.32
+2013,"Mexico","1_c5",5,4,0.57
+2013,"Sweden","1_c5",1,2,-0.46
+2013,"United States of America","1_c5",2,1,-0.31
+2018,"Colombia","2_c5",5,4,0.18
+2018,"Mexico","2_c5",4,5,-0.19
+2013,"Sweden","2_c5",1,2,-0.35
+2013,"United States of America","2_c5",2,1,-0.03
+2018,"Colombia","4_c6",5,4,0.19
+2018,"Mexico","4_c6",4,5,-0.15
+2013,"Sweden","5_c6",1,2,0.07
+2013,"United States of America","5_c6",2,1,0.57
+2018,"Colombia","8_c6",5,4,0.38
+2018,"Mexico","8_c6",4,5,0.1
+2013,"Sweden","1_c7",1,2,-1.59
+2013,"United States of America","1_c7",2,1,-0.52
+2018,"Sweden","2_c7",2,1,1.85
+2018,"United States of America","2_c7",1,2,-0.18
+2013,"Sweden","3_c7",1,2,-0.11
+2013,"United States of America","3_c7",2,1,0.85
+2013,"Sweden","1_c8",1,2,-0.95
+2013,"United States of America","1_c8",2,1,-0.45
+2018,"Colombia","2_c8",5,4,0.16
+2018,"Mexico","2_c8",4,5,-0.07
+2013,"Sweden","2_c8",1,2,-0.24
+2013,"United States of America","2_c8",2,1,0.21
+2018,"Colombia","3_c8",5,4,0.3
+2018,"Mexico","3_c8",4,5,-0.19
+2018,"Sweden","3_c8",2,1,1.37
+2018,"United States of America","3_c8",1,2,0.6
+2018,"Colombia","1_c9",5,4,0.68
+2018,"Mexico","1_c9",4,5,0.08
+2013,"Colombia","2_c9",4,5,-1.65
+2013,"Mexico","2_c9",5,4,0.44
+2018,"Colombia","3_c9",5,4,0.33
+2018,"Mexico","3_c9",4,5,-0.27
+2013,"Sweden","3_c9",1,2,-0.11
+2013,"United States of America","3_c9",2,1,0.43

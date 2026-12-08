@@ -1,0 +1,45 @@
+"componente","nombre_corto","variable_original","dif_media_abs","dif_max_abs","obs_cambia_rank","max_cambio_rank"
+"C7","1_c7","Ei Credit market regulation",1.49,2.04,2,1
+"C9","2_c9","Giii Inheritance Rights",1.1,2.49,2,1
+"C7","3_c7","Eiii Business regulation",0.89,1.52,2,1
+"C7","2_c7","Eii Labor market regulations",0.74,2.01,2,1
+"C2","2_c2","D1",0.65,1.6,2,1
+"C9","4_c9","IPRI",0.62,1.23,0,0
+"C9","1_c9","Biii  Property rights",0.57,1.86,2,1
+"C2","1_c2","Fi Direct Attacks on Press",0.56,1.94,0,0
+"C8","3_c8","A Size of Government",0.5,1.37,4,1
+"C8","1_c8","C Sound Money",0.49,1.12,2,1
+"C5","1_c5","v2clacfree_osp",0.39,0.81,4,1
+"C5","3_c5","v2cainsaut_osp",0.34,1.01,0,0
+"C9","3_c9","realprop_contr",0.34,0.71,4,1
+"C1","4_c1","Bii Disappearances, Conflicts, and Terrorism",0.33,0.69,0,0
+"C2","3_c2","freexp",0.32,0.84,2,1
+"C8","4_c8","5D Freedom to enter markets and compete",0.32,0.68,0,0
+"C6","5_c6","v2catrauni_osp",0.29,0.57,2,1
+"C4","4_c4","fremov",0.28,0.64,0,0
+"C5","2_c5","v2xca_academ",0.27,0.63,4,1
+"C8","2_c8","D Freedom to trade internationally",0.26,0.93,4,1
+"C1","3_c1","Bi Homicide",0.24,0.5,0,0
+"C4","1_c4","v2clfmove_osp",0.23,0.83,0,0
+"C6","1_c6","v2mecenefm_osp",0.21,0.47,0,0
+"C6","4_c6","v2clkill_osp",0.2,0.5,2,1
+"C3","1_c3","v2cseeorgs_osp",0.19,0.48,0,0
+"C6","8_c6","prep_edu",0.19,0.47,2,1
+"C1","2_c1","Bviii Police and crime",0.17,0.38,0,0
+"C3","3_c3","freass",0.17,0.43,0,0
+"C3","5_c3","freerel_av",0.16,0.54,0,0
+"C4","2_c4","v2cldmovem_osp",0.16,0.75,0,0
+"C3","2_c3","v2csreprss_osp",0.15,0.45,0,0
+"C6","3_c6","v2x_cspart",0.15,0.34,0,0
+"C4","3_c4","v2cldmovew_osp",0.14,0.63,0,0
+"C1","8_c1","Factor 8 criminal justice",0.12,0.23,0,0
+"C3","4_c3","freedom_pp",0.11,0.42,0,0
+"C6","2_c6","v2meslfcen_osp",0.11,0.3,0,0
+"C1","7_c1","Factor 7 civil justice",0.1,0.16,0,0
+"C3","6_c3","v2csrlgrep_osp",0.1,0.29,0,0
+"C6","7_c6","Contrap_jud_ejec",0.1,0.34,0,0
+"C1","1_c1","Bi  Judicial independence",0.08,0.16,0,0
+"C1","6_c1","Biv Military interference",0.08,0.21,2,1
+"C1","9_c1","Prom_procjust",0.07,0.21,2,1
+"C6","6_c6","Gvt powers limited leg",0.07,0.2,0,0
+"C1","5_c1","Bv Legal integrity",0.06,0.11,0,0
